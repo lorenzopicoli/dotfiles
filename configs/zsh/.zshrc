@@ -86,3 +86,4 @@ eval "$(fzf --zsh| sed -e '/zmodload/s/perl/perl_off/' -e '/selected/s/fc -rl/fc
 eval "$(zoxide init zsh)"
 export EDITOR="nvim"
 export TERMINAL="ghostty"
+export SSH_AUTH_SOCK="$HOME/.bitwarden-ssh-agent.sock"

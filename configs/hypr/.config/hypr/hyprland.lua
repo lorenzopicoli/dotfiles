@@ -371,3 +371,17 @@ hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true 
 -- fileManager is intentionally retained from your old config even though
 -- the SUPER+E bind was commented out.
 -- hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
+--
+--
+hl.window_rule({
+	match = { class = "^Bitwarden$" },
+	focus_on_activate = true,
+})
+
+-- Manual fallback: Super+B brings Bitwarden forward
+hl.bind(
+	"SUPER + B",
+	hl.dsp.focus({
+		window = "class:^Bitwarden$",
+	})
+)
